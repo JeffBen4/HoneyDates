@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFCD00">
+
+    <!-- Panales difuminados (decor) -->
+    <ImageView
+        android:id="@+id/decorTopLeft"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:alpha="0.20"
+        android:scaleType="centerInside"
+        android:src="@drawable/panal_blur"
+        android:translationX="-50dp"
+        android:translationY="-50dp" />
+
+    <ImageView
+        android:id="@+id/decorBottomRight"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:alpha="0.20"
+        android:scaleType="centerInside"
+        android:src="@drawable/panal_blur"
+        android:translationX="40dp"
+        android:translationY="40dp" />
+
+    <!-- Contenido -->
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp">
+
+        <!-- Pregunta -->
+        <TextView
+            android:id="@+id/tvPregunta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¿Qué buscas?"
+            android:textColor="#1C1C1C"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:letterSpacing="0.01"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Opción Novia (botón) -->
+        <LinearLayout
+            android:id="@+id/btnNovia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/option_bg_selector"
+            android:foreground="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp">
+
+            <ImageView
+                android:layout_width="200dp"
+                android:layout_height="180dp"
+                android:src="@drawable/placeholder_novia"
+                android:scaleType="centerCrop"
+                android:contentDescription="Opción Novia" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Novia"
+                android:textColor="#1C1C1C"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <!-- Opción Novio (botón) -->
+        <LinearLayout
+            android:id="@+id/btnNovio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/option_bg_selector"
+            android:foreground="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="16dp"
+            android:layout_marginBottom="28dp">
+
+            <ImageView
+                android:layout_width="200dp"
+                android:layout_height="180dp"
+                android:src="@drawable/placeholder_novio"
+                android:scaleType="centerCrop"
+                android:contentDescription="Opción Novio" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Novio"
+                android:textColor="#1C1C1C"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

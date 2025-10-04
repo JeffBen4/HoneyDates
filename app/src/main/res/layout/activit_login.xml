@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFCD00">
+
+    <!-- Contenido principal centrado -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:layout_centerInParent="true">
+
+        <ImageView
+            android:id="@+id/logo"
+            android:layout_width="215dp"
+            android:layout_height="245dp"
+            android:layout_marginBottom="5dp"
+            android:contentDescription="Logo de Honey-Dates"
+            android:src="@drawable/abeja" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="39dp"
+            android:text="Honey-Dates"
+            android:textColor="#1C1C1C"
+            android:textSize="48sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnGoogle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="30dp"
+            android:background="@drawable/rounded_button_shadow"
+            android:drawableLeft="@drawable/ic_google"
+            android:drawablePadding="3dp"
+            android:paddingStart="30dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="29dp"
+            android:paddingBottom="12dp"
+            android:text="Continuar con Google"
+            android:textColor="#635323"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Panal difuminado arriba izquierda -->
+    <ImageView
+        android:id="@+id/decorTopLeft"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:alpha="0.25"
+        android:scaleType="centerInside"
+        android:src="@drawable/panal_blur"
+        android:translationX="-50dp"
+        android:translationY="-50dp" />
+
+    <!-- Panal difuminado abajo derecha -->
+    <ImageView
+        android:id="@+id/decorBottomRight"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:alpha="0.25"
+        android:scaleType="centerInside"
+        android:src="@drawable/panal_blur"
+        android:translationX="40dp"
+        android:translationY="40dp" />
+
+</RelativeLayout>
